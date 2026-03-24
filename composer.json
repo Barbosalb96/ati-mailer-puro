@@ -1,0 +1,25 @@
+{
+    "name": "atima/php-email-lib",
+    "description": "Cliente PHP puro para envio de e-mails via API HTTP customizada (sem dependências de framework)",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "barbosalucas",
+            "email": "barbosalucaslbs96@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-fileinfo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Atima\\PhpEmailLib\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
